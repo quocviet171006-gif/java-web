@@ -1,0 +1,90 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+    max-width: 800px;
+    margin: 32px auto;
+    padding: 0 24px;
+    color: #222;
+}
+
+h1, h2 {
+    color: teal;
+}
+
+h1 {
+    font-size: 28px;
+}
+
+h2 {
+    font-size: 20px;
+}
+
+.form-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+label {
+    width: 100px;
+}
+
+input[type="text"], input[type="email"] {
+    box-sizing: border-box;
+    width: 280px;
+    max-width: 100%;
+    padding: 7px 9px;
+    border: 1px solid #999;
+    font: inherit;
+}
+
+button {
+    padding: 7px 14px;
+    font: inherit;
+    cursor: pointer;
+}
+
+.error {
+    color: #b42318;
+}
+
+.user-details {
+    display: grid;
+    grid-template-columns: 100px minmax(0, 1fr);
+    gap: 8px;
+}
+
+.user-details dt {
+    font-weight: bold;
+}
+
+.user-details dd {
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0;
+}
+
+th, td {
+    border: 1px solid #b8c4ce;
+    padding: 10px 12px;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+th {
+    background-color: #eef3f6;
+}
+
+footer {
+    margin-top: 32px;
+    border-top: 1px solid #ddd;
+    font-size: 13px;
+}

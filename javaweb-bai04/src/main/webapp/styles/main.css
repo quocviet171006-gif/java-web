@@ -1,0 +1,95 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+}
+
+h1 {
+    color:rgb(5, 169, 169);
+    font-size: 28px;
+}
+
+table {
+    width: auto;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 6px 8px;
+    text-align: left;
+}
+
+.quantity-form {
+    display: flex;
+    gap: 5px;
+}
+
+.quantity-form input[type="number"] {
+    width: 50px;
+}
+
+button {
+    background-color: rgb(241, 240, 240);
+    color: black;
+    cursor: pointer;
+    padding: 5px 5px;
+}
+
+p {
+    font-size: 15px;
+    margin-top: 20px;
+}
+
+.cart-buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+}
+
+.cart-buttons form {
+    margin: 0;
+}
+
+.cookies-table {
+    width: 100%;
+    max-width: 720px;
+    table-layout: fixed;
+    margin-bottom: 16px;
+}
+
+.cookies-table th,
+.cookies-table td {
+    border: 1px solid #b8c4ce;
+    padding: 10px 12px;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+}
+
+.cookies-table th {
+    background-color: #eef3f6;
+}
+
+.cookies-table th:first-child {
+    width: 30%;
+}
+
+.customer-form {
+    max-width: 380px;
+}
+
+.customer-form > p {
+    display: grid;
+    grid-template-columns: 100px minmax(0, 1fr);
+    align-items: center;
+    column-gap: 8px;
+}
+
+.customer-form input {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    padding: 4px 6px;
+    font: inherit;
+}
